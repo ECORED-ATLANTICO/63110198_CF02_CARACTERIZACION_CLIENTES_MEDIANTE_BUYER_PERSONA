@@ -148,7 +148,7 @@
       .col-lg-7
         p Los #[em pain points] o puntos de dolor corresponden a los problemas, dificultades, necesidades insatisfechas o barreras que experimenta el cliente potencial y que motivan la búsqueda de una solución. Su identificación constituye un elemento fundamental para la construcción del #[em buyer persona], ya que permite comprender las situaciones que afectan la experiencia del cliente y orientar la propuesta de valor hacia la resolución de esas necesidades.  
         .bg-primario-p10.p-4.rounded-4.py-3.mb-3
-          p.mb-0 Reconocer los #[em pain points] facilita el desarrollo de estrategias comerciales más relevantes, puesto que la comunicación puede enfocarse en demostrar cómo un producto o servicio contribuye a solucionar problemas específicos, esta información también apoya el diseño de contenidos, campañas y argumentos comerciales que respondan directamente a las expectativas del cliente potencial.
+          p.mb-0 Reconocer los #[em pain points] facilita el desarrollo de estrategias comerciales más relevantes, puesto que la comunicación puede enfocarse en demostrar cómo un producto o servicio contribuye a solucionar problemas específicos. Esta información también apoya el diseño de contenidos, campañas y argumentos comerciales que respondan directamente a las expectativas del cliente potencial.
   
     .row.justify-content-center.z-2.mb-4
       .col-xl-10

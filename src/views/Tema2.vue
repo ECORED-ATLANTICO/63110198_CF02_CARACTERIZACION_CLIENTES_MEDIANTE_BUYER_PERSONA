@@ -26,7 +26,7 @@
 
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5.z-2
       .col-lg-9
-        p El #[em lead scoring] es una metodología utilizada para evaluar y clasificar prospectos mediante la asignación de una puntuación basada en características previamente definidas por la organización, esta valoración considera aspectos como el perfil del prospecto, su comportamiento frente a la marca y el nivel de interés demostrado durante su interacción con los diferentes canales de comunicación.  
+        p El #[em lead scoring] es una metodología utilizada para evaluar y clasificar prospectos mediante la asignación de una puntuación basada en características previamente definidas por la organización. Esta valoración considera aspectos como el perfil del prospecto, su comportamiento frente a la marca y el nivel de interés demostrado durante su interacción con los diferentes canales de comunicación.  
         .bg-primario-p5.p-4.rounded-4.py-3.mb-3
           p.mb-0 El propósito es identificar cuáles prospectos presentan una mayor probabilidad de convertirse en clientes y, por tanto, requieren una atención prioritaria.  
         p.mb-4.mb-lg-0 La implementación del #[em lead scoring] permite sustituir decisiones basadas en la intuición por criterios objetivos y consistentes. De esta manera, las organizaciones pueden concentrar sus esfuerzos comerciales en las oportunidades con mayor potencial, mejorar la coordinación entre #[em marketing] y ventas y aumentar la eficiencia de los procesos de conversión. 
@@ -102,7 +102,7 @@
                 img.imgw-145.mb-4.mb-lg-0(src="@/assets/curso/tema1/6.png", alt="" data-aos="zoom-in-down")
             .col-lg-10
               h5 Ejemplo aplicado
-              p #[strong NovaMarket S.A.S.] asigna una mayor puntuación a los prospectos que pertenecen a empresas del sector deportivo, ocupan cargos relacionados con la toma de decisiones comerciales y han interactuado recientemente con el catálogo digital o solicitado una demostración de productos,  esta combinación entre variables de perfil y comportamiento permite identificar con mayor precisión cuáles contactos representan oportunidades comerciales prioritarias.
+              p #[strong NovaMarket S.A.S.] asigna una mayor puntuación a los prospectos que pertenecen a empresas del sector deportivo, ocupan cargos relacionados con la toma de decisiones comerciales y han interactuado recientemente con el catálogo digital o solicitado una demostración de productos. Esta combinación entre variables de perfil y comportamiento permite identificar con mayor precisión cuáles contactos representan oportunidades comerciales prioritarias.
 
     .fullwidth-bg.fullwidth-bg--1
     .row.justify-content-center.z-2
